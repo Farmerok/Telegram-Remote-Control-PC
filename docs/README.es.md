@@ -1,12 +1,31 @@
-# PCGuardControl
+<div align="center">
+
+# 🛡️ PCGuardControl
+
+**Control remoto de un ordenador con Windows mediante Telegram**
+
+![Windows](https://img.shields.io/badge/Windows-7%20%7C%208%20%7C%2010%20%7C%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+![License](https://img.shields.io/badge/Licencia-Propietaria-red?style=for-the-badge)
+
+[Introducción](#-introducción) •
+[Funciones](#-funciones-principales) •
+[Sistemas](#️-sistemas-compatibles) •
+[Configuración](#️-configuración-del-script) •
+[Proxy](#-configuración-del-proxy) •
+[Inicio](#-cómo-obtener-los-datos-para-el-inicio)
+
+</div>
+
+---
 
 ## 📝 Introducción
 
-Bienvenido a **PCGuardControl** — una herramienta para controlar de forma remota tu computadora Windows a través de Telegram.
+Te damos la bienvenida a **PCGuardControl**, una herramienta para controlar de forma remota tu propio ordenador con Windows mediante Telegram.
 
-El bot te permite realizar acciones cotidianas en tu PC directamente desde el chat: gestionar la energía y el sonido, trabajar con archivos y aplicaciones, obtener capturas de pantalla, controlar procesos, usar un mouse y teclado remotos, iniciar transmisión de pantalla y cámara, y mucho más.
+El bot permite realizar acciones cotidianas en el PC directamente desde un chat: gestionar la energía y el sonido, trabajar con archivos y aplicaciones, obtener capturas de pantalla, controlar procesos, usar un ratón y un teclado remotos, iniciar la transmisión de la pantalla y de la cámara y mucho más.
 
-Se admite **uno o varios administradores**. Por ejemplo, puedes otorgar acceso a varios usuarios de confianza en la misma computadora.
+Se admiten **uno o varios administradores**. Por ejemplo, se puede dar acceso a varios usuarios de confianza en un mismo ordenador.
 
 El proyecto recibe actualizaciones con correcciones, mejoras y nuevas funciones.
 
@@ -14,218 +33,252 @@ El proyecto recibe actualizaciones con correcciones, mejoras y nuevas funciones.
 
 ## 🌟 Funciones principales
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <img src="resource/image/primarymenuserver.png" width="290px"><br>
-        <b>🔧 Navegación cómoda</b><br>
-        Las funciones principales están organizadas en secciones claras: sistema, transmisión, procesos, multimedia, aplicaciones, plugins y otras herramientas.
-      </td>
-      <td align="center">
-        <img src="resource/image/livecamera.png" width="290px"><br>
-        <b>📸 Cámara</b><br>
-        Obtén imágenes de las cámaras conectadas y usa videovigilancia a través de Telegram.
-      </td>
-      <td align="center">
-        <img src="resource/image/livedesktop.png" width="290px"><br>
-        <b>🖥️ Transmisión en vivo</b><br>
-        Observa tu escritorio en tiempo real, elige el monitor, los FPS, la calidad y la escala. Se admite transmisión de audio por separado.
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="resource/image/language.png" width="290px"><br>
-        <b>🌍 8 idiomas de interfaz</b><br>
-        Inglés, ucraniano, ruso, español, italiano, francés, alemán y árabe.
-      </td>
-      <td align="center">
-        <img src="resource/image/botconfig.png" width="290px"><br>
-        <b>🤖 Configuración del bot</b><br>
-        Administra administradores, token, proxy, usuarios y la ubicación de la configuración. Cada administrador puede tener configuraciones de acceso independientes a las funciones y secciones del bot.
-      </td>
-      <td align="center">
-        <img src="resource/image/panelbot.png" width="290px"><br>
-        <b>⚙️ Panel del bot</b><br>
-        Reinicio, ejecución con derechos de administrador, inicio automático, notificaciones, idioma, actualizaciones, rendimiento, restablecimiento de configuración y otros ajustes.
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="resource/image/panelsystem.png" width="290px"><br>
-        <b>🧰 Panel del sistema</b><br>
-        Acceso rápido al sistema, funciones peligrosas, limpieza, instalador de programas, aplicaciones, transmisión en vivo, procesos, multimedia, módulos y plugins.
-      </td>
-      <td align="center">
-        <img src="resource/image/systemSection.png" width="290px"><br>
-        <b>🖥️ Control de Windows</b><br>
-        Energía, bloqueo de pantalla, cierre de sesión, red, Wi-Fi, reinicio del Explorador, brillo, batería, protección antirrobo y sensor de movimiento.
-      </td>
-      <td align="center">
-        <img src="resource/image/PowerPC.png" width="290px"><br>
-        <b>🔋 Gestión de energía</b><br>
-        Apaga, reinicia o pon en hibernación tu PC de inmediato o mediante un temporizador. Se dispone de entrada manual de tiempo y cancelación de una acción programada.
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="resource/image/playersettings.png" width="290px"><br>
-        <b>🎵 Control multimedia</b><br>
-        Controla la reproducción y el volumen: pausa/reanudación, pista anterior/siguiente, silencio y ajuste del nivel de volumen.
-      </td>
-      <td align="center">
-        <img src="resource/image/devicecontrol.png" width="290px"><br>
-        <b>🖱️ Teclado, mouse y portapapeles</b><br>
-        Controla el mouse y el teclado, introduce texto, envía combinaciones de teclas y trabaja con el portapapeles.
-      </td>
-      <td align="center">
-        <img src="resource/image/takescreenshot.png" width="290px"><br>
-        <b>🖼️ Capturas de pantalla</b><br>
-        Toma una captura de un monitor o de todos, activa la visualización del cursor, elige el formato de imagen, el tamaño y el monitor predeterminado.
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="resource/image/processmonitoring.png" width="290px"><br>
-        <b>📊 Monitoreo de procesos</b><br>
-        Rastrea el inicio de aplicaciones, usa una lista negra y recibe notificaciones sobre procesos detectados o desconocidos.
-      </td>
-      <td align="center">
-        <img src="resource/image/checkprocess.png" width="290px"><br>
-        <b>🗂️ Administrador de procesos</b><br>
-        Visualiza los procesos en ejecución, PID, carga, relaciones padre/hijo, usa la búsqueda y finaliza el proceso seleccionado.
-      </td>
-      <td align="center">
-        <img src="resource/image/browsercontrol.png" width="290px"><br>
-        <b>🌐 Control del navegador</b><br>
-        Cambia de página, actualiza una pestaña, realiza una búsqueda, abre nuevas pestañas, desplaza la página y cierra pestañas o el navegador.
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="resource/image/installerapp.png" width="290px"><br>
-        <b>🔧 Instalación de programas</b><br>
-        Instala aplicaciones mediante Chocolatey: elige categorías, usa la búsqueda, instalación múltiple, actualiza paquetes obsoletos o introduce el nombre del programa manualmente.
-      </td>
-      <td align="center">
-        <img src="resource/image/myaplication.png" width="290px"><br>
-        <b>🈸 Mis aplicaciones</b><br>
-        Agrega tus propios programas con un nombre y una ruta de archivo, y luego ejecútalos, edítalos o elimínalos de la lista.
-      </td>
-      <td align="center">
-        <img src="resource/image/filemanager.png" width="290px"><br>
-        <b>📂 Administrador de archivos</b><br>
-        Visualiza el directorio actual y la cantidad de carpetas y archivos, navega entre unidades y carpetas, retrocede y administra archivos directamente desde Telegram.
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="resource/image/clicker.png" width="290px"><br>
-        <b>🔘 Autoclicker</b><br>
-        Inicia clics automáticos del mouse o del teclado y pausálos directamente desde Telegram.
-      </td>
-      <td align="center">
-        <img src="resource/image/jokemenu.png" width="290px"><br>
-        <b>🤡 Menú de bromas</b><br>
-        Pitido, advertencias del sistema, movimiento caótico del mouse, congelación de pantalla, reproducción de audio, texto a voz y sacudida de la ventana activa.
-      </td>
-      <td align="center">
-        <img src="resource/image/scaryfunc.png" width="290px"><br>
-        <b>⚠️ Funciones peligrosas</b><br>
-        Una sección separada para acciones de mayor riesgo, incluyendo provocar una pantalla azul (BSOD) y finalizar un proceso de forma forzada.
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="resource/image/recording.png" width="290px"><br>
-        <b>🎬 Grabación</b><br>
-        Toma capturas de pantalla y fotos con la cámara, graba video de la webcam, de uno o de todos los monitores y audio desde un micrófono seleccionado. Para la grabación se puede elegir el dispositivo, el monitor y la duración.
-      </td>
-    </tr>
-  </table>
-</div>
+🔧 **Navegación cómoda** — las funciones principales están reunidas en secciones claras: sistema, transmisión, procesos, multimedia, aplicaciones, plugins y otras herramientas.
+
+> 👇 Haz clic en una sección para desplegar una minigalería y su descripción.
+
+<details open>
+<summary><b>📡 Transmisión en directo</b></summary>
+
+<br>
+
+<p align="center">
+  <img src="resource/image/primarymenuserver.png" width="275" align="top" alt="Selección del modo de transmisión">
+  <img src="resource/image/livecamera.png" width="275" align="top" alt="Cámara">
+  <img src="resource/image/livedesktop.png" width="275" align="top" alt="Escritorio">
+  <img src="resource/image/liveFileManager.png" width="275" align="top" alt="Administrador de archivos">
+</p>
+
+- **🖥️ Transmisión en directo** — mira el escritorio en tiempo real, elige el monitor, los FPS, la calidad y la escala. Se admite una transmisión de audio independiente: puedes escuchar el micrófono y el sonido del sistema.
+  - **📁 Administrador de archivos** — la transmisión incluye un administrador de archivos completo: explora archivos, usa la vista previa, descárgalos y elimínalos.
+- **📸 Cámara** — recibe la imagen de las cámaras conectadas y usa la videovigilancia a través de Telegram. Hay transmisión de audio disponible: puedes escuchar el micrófono y el sonido del sistema.
+
+</details>
+
+<details>
+<summary><b>🤖 Bot y ajustes</b></summary>
+
+<br>
+
+<p align="center">
+  <img src="resource/image/language.png" width="275" align="top" alt="Idioma de la interfaz">
+  <img src="resource/image/botconfig.png" width="275" align="top" alt="Configuración del bot">
+  <img src="resource/image/panelbot.png" width="275" align="top" alt="Panel del bot">
+  <img src="resource/image/preferences.png" width="275" align="top" alt="Preferencias del bot">
+</p>
+
+- **🌍 8 idiomas de interfaz** — inglés, ucraniano, ruso, español, italiano, francés, alemán y árabe.
+- **🤖 Configuración del bot** — gestiona administradores, token, proxy, usuarios y la ubicación de la configuración. Para cada administrador se puede configurar por separado el acceso a las funciones y secciones del bot.
+- **⚙️ Panel del bot** — desde el panel del bot están disponibles:
+  - reinicio del bot;
+  - reinicio con derechos de administrador;
+  - apagado del bot;
+  - activación/desactivación de notificaciones;
+  - cambio de idioma;
+  - centro de actualizaciones;
+  - gestión del inicio automático;
+  - ajustes;
+  - restablecimiento de la configuración;
+  - configuración del bot;
+  - selección del perfil de rendimiento del bot.
+
+</details>
+
+<details>
+<summary><b>🧰 Sistema y energía</b></summary>
+
+<br>
+
+<p align="center">
+  <img src="resource/image/panelsystem.png" width="275" align="top" alt="Panel del sistema">
+  <img src="resource/image/systemSection.png" width="275" align="top" alt="Gestión de Windows">
+  <img src="resource/image/PowerPC.png" width="275" align="top" alt="Gestión de energía">
+</p>
+
+- **🧰 Panel del sistema** — acceso rápido al sistema, funciones peligrosas, limpieza, instalador de programas, aplicaciones, transmisión en directo, procesos, multimedia, módulos y plugins.
+- **🖥️ Gestión de Windows** — energía, bloqueo de pantalla, cierre de sesión, red, Wi‑Fi, reinicio del Explorador, brillo, batería, protección antirrobo y sensor de movimiento.
+- **🔋 Gestión de energía** — apaga, reinicia o hiberna el PC de inmediato o con temporizador. Se puede introducir la hora manualmente y cancelar la acción programada.
+
+</details>
+
+<details>
+<summary><b>🎵 Multimedia, ratón y teclado</b></summary>
+
+<br>
+
+<p align="center">
+  <img src="resource/image/playersettings.png" width="400" align="top" alt="Control multimedia">
+  <img src="resource/image/devicecontrol.png" width="359" align="top" alt="Teclado, ratón y portapapeles">
+</p>
+
+- **🎵 Control multimedia** — controla la reproducción y el volumen: pausa/reanudar, pista anterior/siguiente, silenciar y cambiar el nivel de volumen.
+- **🖱️ Teclado, ratón y portapapeles** — controla el ratón y el teclado, escribe texto, envía combinaciones de teclas y trabaja con el portapapeles.
+
+</details>
+
+<details>
+<summary><b>🖼️ Capturas y grabación</b></summary>
+
+<br>
+
+<p align="center">
+  <img src="resource/image/takescreenshot.png" width="480" align="top" alt="Capturas de pantalla">
+  <img src="resource/image/recording.png" width="340" align="top" alt="Grabación">
+  <img src="resource/image/recordingexample.png" width="340" align="top" alt="Ejemplo de grabación de pantalla">
+</p>
+
+- **🖼️ Capturas de pantalla** — obtén una captura de uno o de todos los monitores, activa la visualización del cursor, elige el formato de imagen, el tamaño y el monitor predeterminado.
+- **🎬 Grabación** — haz capturas y fotos con la cámara, graba vídeo con la webcam, la pantalla de uno o de todos los monitores y el sonido de un micrófono seleccionado. Para la grabación se pueden elegir el dispositivo, el monitor y la duración.
+
+</details>
+
+<details>
+<summary><b>📊 Procesos</b></summary>
+
+<br>
+
+<p align="center">
+  <img src="resource/image/processmonitoring.png" width="400" align="top" alt="Monitorización de procesos">
+  <img src="resource/image/checkprocess.png" width="400" align="top" alt="Administrador de procesos">
+</p>
+
+- **📊 Monitorización de procesos** — vigila el inicio de aplicaciones, usa una lista negra y recibe notificaciones sobre procesos detectados o desconocidos.
+- **🗂️ Administrador de procesos** — consulta los procesos en ejecución, PID, carga, relaciones padre/hijo, usa la búsqueda y finaliza el proceso seleccionado.
+
+</details>
+
+<details>
+<summary><b>🌐 Navegador y aplicaciones</b></summary>
+
+<br>
+
+<p align="center">
+  <img src="resource/image/browsercontrol.png" width="275" align="top" alt="Control del navegador">
+  <img src="resource/image/installerapp.png" width="275" align="top" alt="Instalación de programas">
+  <img src="resource/image/myaplication.png" width="275" align="top" alt="Mis aplicaciones">
+</p>
+
+- **🌐 Control del navegador** — cambia de página, actualiza una pestaña, realiza búsquedas, abre pestañas nuevas, desplázate por la página y cierra pestañas o el navegador.
+- **🔧 Instalación de programas** — instala aplicaciones mediante Chocolatey: elige categorías, usa la búsqueda, la instalación múltiple, actualiza paquetes obsoletos o introduce el nombre del programa manualmente.
+- **🈸 Mis aplicaciones** — añade tus propios programas con nombre y ruta del archivo, y luego ejecútalos, modifícalos o elimínalos de la lista.
+
+</details>
+
+<details>
+<summary><b>📂 Administrador de archivos</b></summary>
+
+<br>
+
+<p align="center">
+  <img src="resource/image/filemanager.png" width="350" align="top" alt="Administrador de archivos">
+  <img src="resource/image/Examplefilemanager.png" width="350" align="top" alt="Ejemplo de visualización de un archivo">
+</p>
+
+- **📂 Administrador de archivos** — consulta el directorio actual y el número de carpetas y archivos, muévete entre discos y directorios, vuelve atrás y gestiona archivos directamente desde Telegram.
+
+</details>
+
+<details>
+<summary><b>🔘 Autoclicker, bromas y funciones peligrosas</b></summary>
+
+<br>
+
+<p align="center">
+  <img src="resource/image/clicker.png" width="275" align="top" alt="Autoclicker">
+  <img src="resource/image/jokemenu.png" width="275" align="top" alt="Menú de bromas">
+  <img src="resource/image/scaryfunc.png" width="275" align="top" alt="Funciones peligrosas">
+</p>
+
+- **🔘 Autoclicker** — inicia pulsaciones automáticas del ratón o del teclado y ponlas en pausa directamente desde Telegram.
+- **🤡 Menú de bromas** — señal sonora, avisos del sistema, movimiento caótico del ratón, congelación de la pantalla, reproducción de audio, lectura de texto en voz alta y sacudida de la ventana activa.
+- **⚠️ Funciones peligrosas** — una sección aparte para acciones de riesgo elevado, incluido provocar una BSOD y finalizar un proceso a la fuerza.
+
+</details>
 
 ---
 
 ## 📂 Gestión de archivos y carpetas
 
-PCGuardControl permite trabajar con el sistema de archivos de la computadora sin acceso directo al escritorio.
+PCGuardControl permite trabajar con el sistema de archivos del ordenador sin acceso directo al escritorio.
 
-- **📁 Navegación por carpetas** — desplázate entre directorios y visualiza su contenido.
-- **📂 Creación de carpetas** — crea nuevos directorios en la ubicación elegida.
-- **✏️ Renombrar** — cambia los nombres de archivos y carpetas.
-- **🔍 Ver contenido** — obtén una lista de archivos y carpetas del directorio actual.
-- **📥 Subir a la PC** — envía archivos desde Telegram a la computadora.
-- **📤 Descargar de la PC** — obtén los archivos necesarios de la computadora hacia Telegram.
-- **🚀 Ejecutar archivos** — abre archivos y programas del directorio seleccionado.
-- **🗑️ Eliminación** — elimina los archivos y carpetas seleccionados.
-- **🔗 Descarga por enlace** — descarga archivos a la PC mediante un enlace directo.
+| | Función | Descripción |
+|:-:|:--|:--|
+| 📁 | **Navegación por carpetas** | Muévete entre directorios y consulta su contenido. |
+| 📂 | **Creación de carpetas** | Crea nuevos directorios en la ubicación elegida. |
+| ✏️ | **Cambio de nombre** | Cambia los nombres de archivos y carpetas. |
+| 🔍 | **Ver el contenido** | Obtén la lista de archivos y carpetas del directorio actual. |
+| 📥 | **Subir al PC** | Envía archivos desde Telegram al ordenador. |
+| 📤 | **Descargar del PC** | Recibe en Telegram los archivos que necesites del ordenador. |
+| 🚀 | **Ejecutar archivos** | Abre archivos y programas del directorio elegido. |
+| 🗑️ | **Eliminación** | Elimina los archivos y carpetas seleccionados. |
+| 🔗 | **Descarga por enlace** | Descarga archivos al PC mediante un enlace directo. |
 
 ---
 
 ## 🛠️ Funciones adicionales
 
-- **💻 Consola** — ejecuta comandos de Windows de forma remota.
-- **✍️ Entrada de texto** — escribe texto en la computadora a través de Telegram.
-- **⌨️ Combinaciones de teclas** — envía combinaciones de teclas personalizadas.
-- **📦 Portapapeles** — visualiza y edita el contenido del portapapeles.
-- **👀 Monitoreo del portapapeles** — recibe notificaciones cuando cambia.
-- **🗣️ Mensajes de voz** — envía audio para reproducirlo en la computadora.
-- **🛡️ Firewall** — administra el estado del firewall de Windows desde el bot.
-- **🖥️ Control del monitor** — enciende o apaga el monitor.
-- **⌨️ Bloqueo de entrada** — restringe el funcionamiento del mouse y el teclado.
-- **🪫 Control de batería** — supervisa la carga de la batería del portátil y recibe notificaciones.
-- **🗂️ Reinicio del Explorador** — reinicia el Explorador de Windows sin reiniciar la PC.
-- **🌐 Red y Wi-Fi** — administra las funciones de red y la configuración Wi-Fi.
-- **👮 Protección antirrobo** — activa un modo de protección que puede bloquear la pantalla al detectar actividad.
-- **🎥 Sensor de movimiento** — usa la cámara para detectar movimiento.
-- **🧩 Módulos y plugins** — amplía las capacidades del bot mediante módulos separados y un administrador de plugins.
-- **🧹 Panel de limpieza** — acceso rápido a las funciones de limpieza.
+| | Función | Descripción |
+|:-:|:--|:--|
+| 💻 | **Consola** | Ejecuta comandos de Windows de forma remota. |
+| ✍️ | **Entrada de texto** | Escribe texto en el ordenador a través de Telegram. |
+| ⌨️ | **Combinaciones de teclas** | Envía atajos de teclado personalizados. |
+| 📦 | **Portapapeles** | Consulta y modifica el contenido del portapapeles. |
+| 👀 | **Monitorización del portapapeles** | Recibe notificaciones cuando cambie. |
+| 🗣️ | **Mensajes de voz** | Envía audio para reproducirlo en el ordenador. |
+| 🛡️ | **Cortafuegos** | Gestiona el estado del Firewall de Windows desde el bot. |
+| 🖥️ | **Control del monitor** | Enciende o apaga el monitor. |
+| ⌨️ | **Bloqueo de entrada** | Restringe el uso del ratón y del teclado. |
+| 🪫 | **Control de la batería** | Vigila la carga del portátil y recibe notificaciones. |
+| 🗂️ | **Reinicio del Explorador** | Reinicia el Explorador de Windows sin reiniciar el PC. |
+| 🌐 | **Red y Wi‑Fi** | Gestiona las funciones de red y los parámetros de Wi‑Fi. |
+| 👮 | **Protección antirrobo** | Activa un modo de protección que puede bloquear la pantalla al detectar actividad. |
+| 🎥 | **Sensor de movimiento** | Usa la cámara para detectar movimiento. |
+| 🧩 | **Módulos y plugins** | Amplía las capacidades del bot mediante módulos independientes y el administrador de plugins. |
+| 🧹 | **Panel de limpieza** | Acceso rápido a las funciones de limpieza. |
+| 🗓️ | **Programador de tareas** | Ejecuta tareas a una hora concreta, a diario o según un horario. |
+| 💾 | **Copias de seguridad de la configuración** | Crea una copia de seguridad de la configuración y restáurala. |
+| 🗃️ | **Importación y copias de plugins** | Importa plugins y crea copias de seguridad de ellos. |
+| 🔌 | **Notificaciones de USB** | Recibe notificaciones al conectar y desconectar dispositivos USB. |
+| 🔒 | **Bloqueo de unidades USB** | Bloquea el uso de unidades USB y supervísalo. |
+| 📡 | **Monitorización en segundo plano** | Vigila la red y la actividad USB en segundo plano. |
+| 🔁 | **Reinicio en BIOS/UEFI** | Reinicia el ordenador directamente en BIOS/UEFI. |
+| ⚡ | **Plan de energía** | Elige un plan de energía de Windows. |
+| ℹ️ | **Información del ordenador** | Consulta información del ordenador. |
+| 🪟 | **Gestión de ventanas** | Gestiona las ventanas activas. |
+| 🚫 | **Bloqueo de usuarios** | Bloquea usuarios y define mensajes individuales para los bloqueados. |
+| 🎹 | **Registro de pulsaciones** | Registra las pulsaciones del teclado además de la entrada de texto habitual. |
 
 ---
 
-## 🖼️ Gestión de fondos de pantalla
+## 🖼️ Gestión del fondo de pantalla
 
-- **📥 Carga de imagen** — guarda la imagen deseada en la computadora.
-- **🎨 Establecer fondo** — envía una imagen a través de Telegram y establécela como fondo del escritorio.
+| | Función | Descripción |
+|:-:|:--|:--|
+| 📥 | **Subir imagen** | Guarda la imagen deseada en el ordenador. |
+| 🎨 | **Establecer fondo** | Envía una imagen por Telegram y establécela como fondo del escritorio. |
 
 ---
 
 ## 💬 Notificaciones
 
-- **📝 Notificaciones del sistema** — muestra mensajes en la computadora.
-- **🔔 Notificaciones del bot** — activa o desactiva las notificaciones desde el panel.
-- **📢 Notificación de actualizaciones** — el bot puede informar sobre el lanzamiento de una nueva versión.
-- **💡 Sugerencias** — de ser necesario, se pueden activar sugerencias para funciones individuales.
-
----
-
-## ⚙️ Panel del bot y configuración
-
-A través del **panel del bot** se puede acceder a:
-
-- reinicio del bot;
-- reinicio con derechos de administrador;
-- desactivación del bot;
-- activación/desactivación de notificaciones;
-- cambio de idioma;
-- centro de actualizaciones;
-- gestión del inicio automático;
-- configuración;
-- restablecimiento de la configuración;
-- configuración del bot;
-- selección del perfil de rendimiento del bot.
+| | Función | Descripción |
+|:-:|:--|:--|
+| 📝 | **Notificaciones del sistema** | Muestra mensajes en el ordenador. |
+| 🔔 | **Notificaciones del bot** | Activa o desactiva las notificaciones desde el panel. |
+| 🚀 | **Notificación de inicio** | Configura la notificación al iniciar el bot: aspecto, frecuencia, nivel de detalle y campos seleccionables. |
+| 📢 | **Notificación de actualizaciones** | El bot puede avisar de la publicación de una nueva versión. |
+| 💡 | **Sugerencias** | Si es necesario, se pueden activar sugerencias para funciones concretas. |
 
 ---
 
 ## 🤖 Configuración del bot
 
-Desde Telegram se puede abrir un panel de configuración independiente y administrar:
+Desde Telegram se puede abrir un panel de configuración independiente y gestionar:
 
-- **administradores** — agregar y eliminar administradores, y configurar individualmente el acceso de cada uno a funciones y secciones específicas del bot;
+- **administradores** — añadir y eliminar administradores, y configurar por separado el acceso de cada uno a las funciones y secciones necesarias del bot;
 - el token del bot de Telegram;
-- proxy;
-- usuarios;
+- el proxy;
+- los usuarios;
 - el directorio de configuración.
 
 ---
@@ -233,11 +286,11 @@ Desde Telegram se puede abrir un panel de configuración independiente y adminis
 ## 🖥️ Sistemas compatibles
 
 | Sistema | Compatibilidad | Nota |
-|---|---:|---|
+|:--|:-:|:--|
 | Linux | ❌ | No compatible |
 | macOS | ❌ | No compatible |
-| Windows 7 | ✔️ | Puede requerirse habilitación manual del inicio automático mediante `msconfig` |
-| Windows 8 | ✔️ | El inicio automático se puede verificar en `Administrador de tareas → Inicio` |
+| Windows 7 | ✔️ | Para el inicio automático puede ser necesario activarlo manualmente mediante `msconfig` |
+| Windows 8 | ✔️ | El inicio automático se puede comprobar en `Administrador de tareas → Inicio` |
 | Windows 10 | ✔️ | Compatible |
 | Windows 11 | ✔️ | Compatible |
 
@@ -245,38 +298,38 @@ Desde Telegram se puede abrir un panel de configuración independiente y adminis
 
 ## ⚠️ Información importante
 
-- El proyecto es **propietario** y no cuenta con código fuente abierto.
-- Las funciones de control remoto, procesos, entrada, archivos y sistema pueden llamar la atención de los antivirus.
-- Descarga el programa únicamente de una fuente en la que confíes.
-- No uses el mismo token de Telegram simultáneamente en varias instancias del programa.
-- Antes de usar las funciones de la sección **Funciones peligrosas**, verifica cuidadosamente la acción seleccionada.
-- Usa el programa únicamente en tu propia computadora o en dispositivos cuyo control esté autorizado.
+> - El proyecto es **propietario** y no tiene código fuente abierto.
+> - Las funciones de control remoto, de trabajo con procesos, entrada, archivos y sistema pueden llamar la atención de los antivirus.
+> - Descarga el programa solo de una fuente en la que confíes.
+> - No uses el mismo token de Telegram simultáneamente en varias instancias del programa.
+> - Antes de usar funciones de la sección **Funciones peligrosas**, comprueba con atención la acción elegida.
+> - Usa el programa solo en tu propio ordenador o en dispositivos que tengas permitido controlar.
 
 ### ¿Qué es `update.exe`?
 
 `update.exe` se utiliza para actualizar PCGuardControl. Permite descargar e instalar una nueva versión sin una reinstalación manual completa.
 
-### Sobre las alertas de antivirus
+### Sobre las detecciones de los antivirus
 
-Algunos antivirus pueden reaccionar ante programas de control remoto debido a sus funciones relacionadas con el sistema, los procesos, los archivos, la entrada y la red.
+Algunos antivirus pueden reaccionar ante programas de control remoto debido a sus funciones de trabajo con el sistema, los procesos, los archivos, la entrada y la red.
 
-Si tu antivirus muestra una advertencia:
+Si el antivirus muestra una advertencia:
 
-1. asegúrate de que el archivo provenga de una fuente oficial o confiable;
-2. verifica el archivo con las herramientas disponibles;
-3. agrégalo a las excepciones solo si estás seguro del origen del archivo.
+1. asegúrate de que el archivo procede de una fuente oficial o de confianza;
+2. comprueba el archivo con las herramientas a tu alcance;
+3. añádelo a las exclusiones solo si estás seguro del origen del archivo.
 
 ### 🚨 Descargo de responsabilidad
 
-Los desarrolladores no se hacen responsables del uso ilegal o no autorizado del programa.
-
-No uses PCGuardControl para acceder a dispositivos ajenos sin permiso, interferir en sistemas de terceros o realizar acciones que infrinjan la ley o los derechos de otras personas.
+> **Los desarrolladores no se hacen responsables del uso ilegal o no autorizado del programa.**
+>
+> No uses PCGuardControl para acceder a dispositivos ajenos sin permiso, interferir en sistemas ajenos ni realizar acciones que infrinjan la ley y los derechos de otras personas.
 
 ---
 
 ## ⚙️ Configuración del script
 
-Existen dos formas de realizar la configuración inicial.
+Hay dos formas de realizar la configuración inicial.
 
 ### Opción 1 — automática
 
@@ -286,7 +339,7 @@ Existen dos formas de realizar la configuración inicial.
 
 ### Opción 2 — manual
 
-Crea junto al programa un archivo `settings.ini`:
+Crea junto al programa el archivo `settings.ini`:
 
 ```ini
 [BotConfig]
@@ -301,15 +354,19 @@ proxy_user =
 proxy_pass =
 ```
 
-> 💡 La sección `[Proxy]` es opcional. Si no usas proxy, deja `use_proxy = False`. Si es necesario, el programa puede crear los parámetros faltantes automáticamente.
+> 💡 La sección `[Proxy]` es opcional. Si no usas proxy, deja `use_proxy = False`. Si es necesario, el programa puede crear automáticamente los parámetros que falten.
 
 ---
 
-## 🌐 Configuración de proxy
+## 🌐 Configuración del proxy
 
-Se puede usar un proxy si la conexión directa a Telegram no está disponible o se requiere otra ruta de conexión.
+Se puede usar un proxy si la conexión directa con Telegram no está disponible o si se necesita otra ruta de conexión.
 
-### Con usuario y contraseña
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**Con usuario y contraseña**
 
 ```ini
 [Proxy]
@@ -320,7 +377,10 @@ proxy_user = mylogin
 proxy_pass = mypassword
 ```
 
-### Sin autorización
+</td>
+<td valign="top" width="50%">
+
+**Sin autenticación**
 
 ```ini
 [Proxy]
@@ -331,30 +391,30 @@ proxy_user =
 proxy_pass =
 ```
 
-Tipos compatibles:
+</td>
+</tr>
+</table>
 
-- `http`
-- `https`
-- `socks5`
+Tipos admitidos: `http`, `https`, `socks5`.
 
 > ⚠️ Los proxies públicos gratuitos suelen ser inestables y pueden dejar de funcionar en cualquier momento.
 
-Si el proxy no está disponible al inicio, el bot realiza hasta **3 intentos de conexión**, tras lo cual desactiva el proxy e inicia mediante una conexión directa. Si el proxy deja de funcionar mientras el bot está en ejecución, también cambia a una conexión directa y envía una notificación a Telegram.
+Si el proxy no está disponible al iniciar, el bot realiza hasta **3 intentos de conexión**, después desactiva el proxy y se inicia con conexión directa. Si el proxy deja de funcionar durante el funcionamiento del bot, este también cambia a la conexión directa y envía una notificación a Telegram.
 
-Puedes configurar o cambiar el proxy directamente en el bot:
+El proxy se puede configurar o cambiar directamente en el bot:
 
 **Panel del bot → Configuración del bot → Proxy**
 
 ---
 
-## 🔑 Cómo obtener los datos de inicio
+## 🔑 Cómo obtener los datos para el inicio
 
 ### 1. Token del bot de Telegram
 
 1. Abre [@BotFather](https://t.me/BotFather).
 2. Envía el comando `/newbot`.
 3. Sigue las instrucciones de Telegram.
-4. Copia el token obtenido en el parámetro `token` del archivo `settings.ini`.
+4. Copia el token recibido en el parámetro `token` del archivo `settings.ini`.
 
 Ejemplo de formato:
 
@@ -362,13 +422,13 @@ Ejemplo de formato:
 123456789:ABCDefghIJKLMNOPQRSTUVWXYZ
 ```
 
-> No compartas el token real del bot con nadie. Con él se puede obtener el control del bot.
+> 🔐 **No compartas con nadie el token real del bot.** Con él se puede obtener acceso al control del bot.
 
 ### 2. ID de Telegram del administrador
 
-Puedes obtener tu ID de Telegram a través de bots de información especializados, por ejemplo `@userinfobot`.
+Puedes obtener tu ID de Telegram mediante bots informativos especiales, por ejemplo `@userinfobot`.
 
-Agrega el ID en:
+Añade el ID en:
 
 ```ini
 admin_list = 123456789
@@ -381,3 +441,9 @@ admin_list = 123456789, 987654321
 ```
 
 ---
+
+<div align="center">
+
+⬆️ [Ir arriba](#️-pcguardcontrol)
+
+</div>
