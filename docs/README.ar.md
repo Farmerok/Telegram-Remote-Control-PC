@@ -48,6 +48,7 @@
   <img src="resource/image/primarymenuserver.png" width="275" align="top" alt="اختيار وضع البث">
   <img src="resource/image/livecamera.png" width="275" align="top" alt="الكاميرا">
   <img src="resource/image/livedesktop.png" width="275" align="top" alt="سطح المكتب">
+  <img src="resource/image/desktop-func.png" width="275" align="top" alt="الوظائف">
   <img src="resource/image/liveFileManager.png" width="275" align="top" alt="مدير الملفات">
 </p>
 

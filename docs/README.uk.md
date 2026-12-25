@@ -46,6 +46,7 @@
   <img src="resource/image/primarymenuserver.png" width="275" align="top" alt="Вибір режиму трансляції">
   <img src="resource/image/livecamera.png" width="275" align="top" alt="Камера">
   <img src="resource/image/livedesktop.png" width="275" align="top" alt="Робочий стіл">
+  <img src="resource/image/desktop-func.png" width="275" align="top" alt="Функції">
   <img src="resource/image/liveFileManager.png" width="275" align="top" alt="Файловий менеджер">
 </p>
 

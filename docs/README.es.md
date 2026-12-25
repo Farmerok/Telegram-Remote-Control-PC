@@ -46,6 +46,7 @@ El proyecto recibe actualizaciones con correcciones, mejoras y nuevas funciones.
   <img src="resource/image/primarymenuserver.png" width="275" align="top" alt="Selección del modo de transmisión">
   <img src="resource/image/livecamera.png" width="275" align="top" alt="Cámara">
   <img src="resource/image/livedesktop.png" width="275" align="top" alt="Escritorio">
+  <img src="resource/image/desktop-func.png" width="275" align="top" alt="Funciones">
   <img src="resource/image/liveFileManager.png" width="275" align="top" alt="Administrador de archivos">
 </p>
 

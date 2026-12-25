@@ -46,6 +46,7 @@ Le projet reçoit des mises à jour avec des corrections, des améliorations et 
   <img src="resource/image/primarymenuserver.png" width="275" align="top" alt="Choix du mode de diffusion">
   <img src="resource/image/livecamera.png" width="275" align="top" alt="Caméra">
   <img src="resource/image/livedesktop.png" width="275" align="top" alt="Bureau">
+  <img src="resource/image/desktop-func.png" width="275" align="top" alt="Fonctions">
   <img src="resource/image/liveFileManager.png" width="275" align="top" alt="Gestionnaire de fichiers">
 </p>
 

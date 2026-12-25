@@ -46,6 +46,7 @@ Das Projekt erhält Updates mit Fehlerbehebungen, Verbesserungen und neuen Funkt
   <img src="resource/image/primarymenuserver.png" width="275" align="top" alt="Auswahl des Übertragungsmodus">
   <img src="resource/image/livecamera.png" width="275" align="top" alt="Kamera">
   <img src="resource/image/livedesktop.png" width="275" align="top" alt="Desktop">
+  <img src="resource/image/desktop-func.png" width="275" align="top" alt="Funktionen">
   <img src="resource/image/liveFileManager.png" width="275" align="top" alt="Dateimanager">
 </p>
 

@@ -46,6 +46,7 @@ The project receives updates with fixes, improvements and new features.
   <img src="resource/image/primarymenuserver.png" width="275" align="top" alt="Streaming mode selection">
   <img src="resource/image/livecamera.png" width="275" align="top" alt="Camera">
   <img src="resource/image/livedesktop.png" width="275" align="top" alt="Desktop">
+  <img src="resource/image/desktop-func.png" width="275" align="top" alt="Functions">
   <img src="resource/image/liveFileManager.png" width="275" align="top" alt="File manager">
 </p>
 
